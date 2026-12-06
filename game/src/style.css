@@ -1,0 +1,28 @@
+/* WHISPER ORBIT — final: gaya overlay dan panel. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04060d; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #dfe8ff; }
+#stage { position: relative; width: 1280px; height: 720px; margin: 0 auto; overflow: hidden; background: #05070f; }
+#game { display: block; width: 1280px; height: 720px; }
+.overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(3, 5, 12, 0.62); z-index: 5; }
+.hidden { display: none !important; }
+.panel { width: 560px; max-width: 90%; background: rgba(6, 10, 22, 0.92); border: 1px solid rgba(140, 170, 230, 0.55); border-radius: 12px; padding: 28px 32px; text-align: center; box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6); }
+.eyebrow { font-size: 12px; letter-spacing: 3px; color: #ffd977; font-weight: 700; }
+h1 { margin: 10px 0 8px; font-size: 44px; letter-spacing: 6px; color: #ffffff; }
+.story { font-size: 15px; line-height: 1.55; color: #c9d6f5; margin: 0 0 14px; }
+.controls { list-style: none; margin: 0 0 18px; padding: 0; font-size: 14px; color: #dfe8ff; line-height: 1.8; }
+.controls b { color: #ffd977; }
+.btn { appearance: none; border: 1px solid #ffd977; background: #ffd977; color: #191204; font-weight: 800; letter-spacing: 2px; font-size: 14px; padding: 12px 26px; border-radius: 8px; cursor: pointer; }
+.btn:hover { background: #ffe9a8; }
+.fine { font-size: 12.5px; color: #8fa0c8; margin: 12px 0 0; }
+.fine.dim { color: #64749c; }
+.decode { width: 480px; }
+.seq { display: flex; gap: 10px; justify-content: center; margin: 16px 0 6px; min-height: 44px; }
+.seq-glyph { width: 44px; height: 44px; line-height: 44px; font-size: 24px; border: 1px solid rgba(140, 170, 230, 0.5); border-radius: 8px; color: #8fa0c8; background: rgba(255, 255, 255, 0.04); }
+.seq-glyph.done { color: #7dffa8; border-color: #7dffa8; }
+.seq-glyph.lit { color: #ffd977; border-color: #ffd977; background: rgba(255, 217, 119, 0.14); }
+.glyphs { display: flex; gap: 12px; justify-content: center; margin: 12px 0 4px; }
+.glyph { position: relative; width: 62px; height: 62px; font-size: 28px; color: #dfe8ff; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(140, 170, 230, 0.6); border-radius: 10px; cursor: pointer; }
+.glyph span { position: absolute; right: 6px; bottom: 4px; font-size: 11px; color: #8fa0c8; }
+.glyph.lit { border-color: #ffd977; color: #ffd977; background: rgba(255, 217, 119, 0.16); }
+.help { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 520px; max-width: 92%; background: rgba(6, 10, 22, 0.95); border: 1px solid rgba(140, 170, 230, 0.55); border-radius: 10px; padding: 18px 22px; font-size: 14px; line-height: 1.6; z-index: 6; }
