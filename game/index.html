@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Whisper Orbit — a listening-ship space exploration game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="title-screen" class="overlay">
+    <div class="panel">
+      <div class="eyebrow">RSV AURIC LISTENER · DEEP RANGE SURVEY</div>
+      <h1>WHISPER ORBIT</h1>
+      <p class="story">Six alien transmissions drift unheard between the stars. Pilot the listening ship, ride the quiet dark, and decode every signal before your fuel — or the storms — run out.</p>
+      <ul class="controls">
+        <li><b>W / ↑</b> thrust &nbsp;·&nbsp; <b>A / D</b> steer</li>
+        <li><b>E</b> listen / chart / dock &nbsp;·&nbsp; <b>1–4</b> answer the signal</li>
+        <li><b>H</b> help &nbsp;·&nbsp; <b>R</b> restart</li>
+      </ul>
+      <button id="start-btn" class="btn">BEGIN THE LISTENING</button>
+      <p class="fine">Decode 6 transmissions, chart planets for fuel, dodge signal storms.</p>
+    </div>
+  </div>
+
+  <div id="decode-panel" class="overlay hidden">
+    <div class="panel decode">
+      <div class="eyebrow" id="decode-source">DECODING</div>
+      <div id="decode-seq" class="seq"></div>
+      <div class="glyphs">
+        <button class="glyph" data-glyph="0">▲<span>1</span></button>
+        <button class="glyph" data-glyph="1">●<span>2</span></button>
+        <button class="glyph" data-glyph="2">◆<span>3</span></button>
+        <button class="glyph" data-glyph="3">■<span>4</span></button>
+      </div>
+      <p id="decode-progress" class="fine"></p>
+      <p id="decode-mistakes" class="fine"></p>
+      <p class="fine dim">Esc closes the decoder.</p>
+    </div>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <div class="panel">
+      <div class="eyebrow">TRANSMISSION COMPLETE</div>
+      <h1 id="end-title">THE CHORUS ANSWERS</h1>
+      <p id="end-text" class="story"></p>
+      <p id="end-stats" class="fine"></p>
+      <button id="restart-btn" class="btn">FLY AGAIN (R)</button>
+    </div>
+  </div>
+
+  <div id="help-panel" class="help hidden">
+    <b>HOW TO PLAY</b><br>
+    Thrust with W / ↑, steer with A / D. Your ship drifts — plan burns early.<br>
+    Fly inside a signal's rings and press E to listen, then repeat the glyph
+    pattern with keys 1–4. Three mistakes and the signal goes quiet.<br>
+    Chart planets (E) for +8 fuel. Dock at stations to refuel.
+    Storms drain hull and scramble thrust — watch the warning.<br>
+    Decode all 6, then reach the Heart Beacon.
+  </div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/world.js"></script>
+<script src="src/ship.js"></script>
+<script src="src/signal.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/depth.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
